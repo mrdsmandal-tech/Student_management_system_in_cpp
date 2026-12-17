@@ -1,0 +1,10 @@
+rollno.    name:      branch:     
+======================================================
+101      nisha     cse
+102      mohit     cse
+101      naveen     cse
+103      mohit     cse
+104      nishant     cse
+105      mohit     cse
+106      akash     mex
+107      mukharjee     eee
